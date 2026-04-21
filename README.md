@@ -27,6 +27,10 @@ CMS with admin panel, multilingual content and role management
 Custom MVC framework built in pure PHP  
 👉 https://github.com/JamDesigns/mvc-php
 
+### 🤖 AI Scam Shield
+AI-powered scam detection app with backend API and mobile client  
+👉 https://github.com/JamDesigns/AI-Scam-Shield
+
 ---
 
 ## 🛠️ Tech Stack
@@ -36,6 +40,7 @@ Custom MVC framework built in pure PHP
 - MySQL / PostgreSQL
 - Docker
 - Git
+- AI-assisted development
 
 ---
 
