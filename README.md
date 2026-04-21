@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Jose Mosquera 👋
 
-<!--
-**JamDesigns/JamDesigns** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior PHP Backend Developer with 10+ years of experience building scalable backend systems and APIs.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 About me
+
+- Strong focus on backend development with **PHP (Laravel & Symfony)**
+- Experience designing **REST APIs, DDD architectures and scalable systems**
+- Comfortable working with **clean architecture, testing and system design**
+- Regular use of **AI tools** to improve development workflows
+
+---
+
+## 🚀 Featured Projects
+
+### 🛒 Cart & Checkout API
+DDD + CQRS shopping cart API built with PHP & Symfony  
+👉 https://github.com/JamDesigns/siroko-cart-api
+
+### 🧩 CMS (Laravel + Filament)
+CMS with admin panel, multilingual content and role management  
+👉 https://github.com/JamDesigns/cms
+
+### 🧱 MVC PHP
+Custom MVC framework built in pure PHP  
+👉 https://github.com/JamDesigns/mvc-php
+
+---
+
+## 🛠️ Tech Stack
+
+- PHP (Laravel, Symfony)
+- REST APIs
+- MySQL / PostgreSQL
+- Docker
+- Git
+
+---
+
+## 📫 Contact
+
+- LinkedIn: https://www.linkedin.com/in/joseamosquera
