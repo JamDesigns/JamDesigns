@@ -1,19 +1,24 @@
-# Hi, I'm Jose Mosquera 👋
+# Senior Full Stack Developer (Angular + Node.js)
 
-Senior PHP Backend Developer with 10+ years of experience building scalable backend systems and APIs.
+Senior Full Stack Developer (Angular + Node.js) with 10+ years of experience building scalable web applications and APIs.
 
 ---
 
 ## 🧠 About me
 
-- Strong focus on backend development with **PHP (Laravel & Symfony)**
-- Experience designing **REST APIs, DDD architectures and scalable systems**
-- Comfortable working with **clean architecture, testing and system design**
-- Regular use of **AI tools** to improve development workflows
+• Full stack development with Angular and Node.js, building scalable web applications and APIs  
+• Experience designing REST APIs and backend services with a strong focus on maintainability and performance  
+• Solid background in PHP (Laravel, Symfony), providing strong backend and architectural foundations  
+• Comfortable working with clean architecture, testing and system design  
+• Experience building real-world products, including AI-powered applications
 
 ---
 
 ## 🚀 Featured Projects
+
+### 🤖 AI Scam Shield
+AI-powered scam detection app with backend API and mobile client  
+👉 https://github.com/JamDesigns/AI-Scam-Shield
 
 ### 🛒 Cart & Checkout API
 DDD + CQRS shopping cart API built with PHP & Symfony  
@@ -27,20 +32,18 @@ CMS with admin panel, multilingual content and role management
 Custom MVC framework built in pure PHP  
 👉 https://github.com/JamDesigns/mvc-php
 
-### 🤖 AI Scam Shield
-AI-powered scam detection app with backend API and mobile client  
-👉 https://github.com/JamDesigns/AI-Scam-Shield
-
 ---
 
 ## 🛠️ Tech Stack
 
-- PHP (Laravel, Symfony)
+- Angular
+- TypeScript
+- Node.js
 - REST APIs
-- MySQL / PostgreSQL
+- PHP (Laravel, Symfony)
+- PostgreSQL / MySQL
 - Docker
 - Git
-- AI-assisted development
 
 ---
 
