@@ -6,11 +6,11 @@ Senior Full Stack Developer with 10+ years of experience building and evolving w
 
 ## 🧠 About me
 
-• Full stack development with Angular, TypeScript, PHP/Laravel and Node.js
-• Experience building and evolving scalable web applications and REST APIs in production environments
-• Strong background in backend architecture, maintainable systems and software quality
-• Comfortable working with Clean Architecture, testing and collaborative Agile development
-• Experience building real-world products, including AI-powered applications
+- Full stack development with Angular, TypeScript, PHP/Laravel and Node.js
+- Experience building and evolving scalable web applications and REST APIs in production environments
+- Strong background in backend architecture, maintainable systems and software quality
+- Comfortable working with Clean Architecture, testing and collaborative Agile development
+- Experience building real-world products, including AI-powered applications
 
 ---
 
