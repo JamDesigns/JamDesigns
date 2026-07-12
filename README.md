@@ -1,6 +1,6 @@
 # Senior Full Stack Developer
 
-Senior Full Stack Developer with 10+ years of experience building and evolving web applications and REST APIs using Angular, TypeScript, PHP/Laravel and Node.js.
+Senior Full Stack Developer with 10+ years of experience building modern web applications, REST APIs and scalable software solutions using Angular, TypeScript, PHP/Laravel and Node.js.
 
 ---
 
