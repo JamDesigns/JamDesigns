@@ -1,15 +1,15 @@
-# Senior Full Stack Developer (Angular + Node.js)
+# Senior Full Stack Developer
 
-Senior Full Stack Developer (Angular + Node.js) with 10+ years of experience building scalable web applications and APIs.
+Senior Full Stack Developer with 10+ years of experience building and evolving web applications and REST APIs using Angular, TypeScript, PHP/Laravel and Node.js.
 
 ---
 
 ## 🧠 About me
 
-• Full stack development with Angular and Node.js, building scalable web applications and APIs  
-• Experience designing REST APIs and backend services with a strong focus on maintainability and performance  
-• Solid background in PHP (Laravel, Symfony), providing strong backend and architectural foundations  
-• Comfortable working with clean architecture, testing and system design  
+• Full stack development with Angular, TypeScript, PHP/Laravel and Node.js
+• Experience building and evolving scalable web applications and REST APIs in production environments
+• Strong background in backend architecture, maintainable systems and software quality
+• Comfortable working with Clean Architecture, testing and collaborative Agile development
 • Experience building real-world products, including AI-powered applications
 
 ---
@@ -17,19 +17,19 @@ Senior Full Stack Developer (Angular + Node.js) with 10+ years of experience bui
 ## 🚀 Featured Projects
 
 ### 🤖 AI Scam Shield
-AI-powered scam detection app with backend API and mobile client  
+AI-powered application featuring a Flutter mobile client, Node.js backend and REST API architecture.  
 👉 https://github.com/JamDesigns/AI-Scam-Shield
 
 ### 🛒 Cart & Checkout API
-DDD + CQRS shopping cart API built with PHP & Symfony  
+Shopping cart and checkout API built with PHP, Symfony, DDD and CQRS.  
 👉 https://github.com/JamDesigns/siroko-cart-api
 
 ### 🧩 CMS (Laravel + Filament)
-CMS with admin panel, multilingual content and role management  
+Laravel CMS featuring an admin panel, multilingual content management and role-based access control.  
 👉 https://github.com/JamDesigns/cms
 
 ### 🧱 MVC PHP
-Custom MVC framework built in pure PHP  
+Educational MVC framework developed in pure PHP to explore framework architecture and design patterns.  
 👉 https://github.com/JamDesigns/mvc-php
 
 ---
